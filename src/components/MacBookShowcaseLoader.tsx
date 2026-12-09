@@ -2,10 +2,10 @@
 
 import dynamic from 'next/dynamic';
 
-const MacBookShowcase = dynamic(() => import('@/components/MacBookShowcase'), {
+const ScrollMacBook = dynamic(() => import('@/components/ScrollMacBook'), {
   ssr: false,
 });
 
 export default function MacBookShowcaseLoader() {
-  return <MacBookShowcase />;
+  return <ScrollMacBook />;
 }

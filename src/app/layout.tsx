@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import GlowCursor from '@/components/GlowCursor';
 
 export const metadata: Metadata = {
@@ -65,10 +64,10 @@ export default function RootLayout({
       <body>
         <GlowCursor />
         {children}
-        <Script src="/assets/system.js" strategy="afterInteractive" />
-        <Script src="/assets/motion/motion.js" strategy="afterInteractive" />
-        <Script src="/assets/layout/layout.js" strategy="afterInteractive" />
-        <Script src="/assets/ui/ui.js" strategy="afterInteractive" />
+        <script type="module" src="/assets/system.js" />
+        <script type="module" src="/assets/motion/motion.js" />
+        <script type="module" src="/assets/layout/layout.js" />
+        <script type="module" src="/assets/ui/ui.js" />
       </body>
     </html>
   );
