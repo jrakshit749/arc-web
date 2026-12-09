@@ -1,0 +1,120 @@
+- generic [ref=f27e2]:
+  - generic [ref=f27e3]:
+    - link "Skip to content" [ref=f27e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=f27e9]:
+      - heading "Navigation Menu" [level=2] [ref=f27e10]
+      - generic [ref=f27e12]:
+        - button "Toggle navigation" [ref=f27e14] [cursor=pointer]
+        - link "Homepage" [ref=f27e18] [cursor=pointer]:
+          - /url: /
+        - link "Sign in" [ref=f27e22] [cursor=pointer]:
+          - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Frishitrebant%2Farc%2Freleases%2Ftag%2Fv2.1.1
+  - main [ref=f27e31]:
+    - generic "Global navigation menu" [ref=f27e34]:
+      - navigation "Breadcrumbs" [ref=f27e37]:
+        - list [ref=f27e38]:
+          - listitem [ref=f27e39]:
+            - link "rishitrebant" [ref=f27e40] [cursor=pointer]:
+              - /url: /rishitrebant
+          - listitem [ref=f27e42]:
+            - link "arc" [ref=f27e43] [cursor=pointer]:
+              - /url: /rishitrebant/arc
+      - heading "Repository navigation" [level=2] [ref=f27e46]
+      - navigation "Repository" [ref=f27e47]:
+        - list [ref=f27e48]:
+          - listitem [ref=f27e49]:
+            - link "Code" [ref=f27e50] [cursor=pointer]:
+              - /url: /rishitrebant/arc
+          - listitem [ref=f27e55]:
+            - link "Issues" [ref=f27e56] [cursor=pointer]:
+              - /url: /rishitrebant/arc/issues
+          - listitem [ref=f27e62]:
+            - link "Pull requests" [ref=f27e63] [cursor=pointer]:
+              - /url: /rishitrebant/arc/pulls
+          - listitem [ref=f27e68]:
+            - link "Actions" [ref=f27e69] [cursor=pointer]:
+              - /url: /rishitrebant/arc/actions
+          - listitem [ref=f27e74]:
+            - link "Projects" [ref=f27e75] [cursor=pointer]:
+              - /url: /rishitrebant/arc/projects
+          - listitem [ref=f27e80]:
+            - link "Security and quality" [ref=f27e81] [cursor=pointer]:
+              - /url: /rishitrebant/arc/security
+          - listitem [ref=f27e86]:
+            - link "Insights" [ref=f27e87] [cursor=pointer]:
+              - /url: /rishitrebant/arc/pulse
+    - generic [ref=f27e94]:
+      - navigation "Breadcrumb" [ref=f27e95]:
+        - list [ref=f27e96]:
+          - listitem [ref=f27e97]:
+            - link "Releases" [ref=f27e98] [cursor=pointer]:
+              - /url: /rishitrebant/arc/releases
+          - listitem [ref=f27e99]:
+            - link "v2.1.1" [ref=f27e100]:
+              - /url: /rishitrebant/arc/releases/tag/v2.1.1
+      - generic [ref=f27e102]:
+        - generic [ref=f27e103]:
+          - generic [ref=f27e104]:
+            - generic [ref=f27e106]:
+              - heading "ARC 2.1.1" [level=1] [ref=f27e107]
+              - link "Latest" [ref=f27e109] [cursor=pointer]:
+                - /url: /rishitrebant/arc/releases/latest
+            - button "Compare" [ref=f27e114] [cursor=pointer]
+          - generic [ref=f27e118]:
+            - generic [ref=f27e119]:
+              - img "@rishitrebant" [ref=f27e120]
+              - link "rishitrebant" [ref=f27e121] [cursor=pointer]:
+                - /url: /rishitrebant
+              - text: released this 2 days ago
+            - link [ref=f27e123] [cursor=pointer]:
+              - /url: /rishitrebant/arc/tree/v2.1.1
+              - generic [ref=f27e124]:
+                - img "Tag" [ref=f27e125]
+                - text: v2.1.1
+            - link [ref=f27e128] [cursor=pointer]:
+              - /url: /rishitrebant/arc/commit/529a9b8ca801403ad5c51b1a99564a4e44d53a74
+              - img "Commit" [ref=f27e129]
+              - code [ref=f27e131]: 529a9b8
+          - paragraph [ref=f27e133]: ARC 2.1.1
+        - group [ref=f27e137]:
+          - button "Assets 4" [expanded] [ref=f27e138] [cursor=pointer]:
+            - generic [ref=f27e139]:
+              - generic [ref=f27e140]: Assets
+              - generic "4" [ref=f27e141]
+          - generic [ref=f27e142]: Loading
+  - contentinfo [ref=f27e150]:
+    - heading "Footer" [level=2] [ref=f27e151]
+    - generic [ref=f27e152]:
+      - generic [ref=f27e153]:
+        - link "GitHub Homepage" [ref=f27e154] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=f27e157]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=f27e158]:
+        - heading "Footer navigation" [level=3] [ref=f27e159]
+        - list "Footer navigation" [ref=f27e160]:
+          - listitem [ref=f27e161]:
+            - link "Terms" [ref=f27e162] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=f27e163]:
+            - link "Privacy" [ref=f27e164] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=f27e165]:
+            - link "Security" [ref=f27e166] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=f27e167]:
+            - link "Status" [ref=f27e168] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=f27e169]:
+            - link "Community" [ref=f27e170] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=f27e171]:
+            - link "Docs" [ref=f27e172] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=f27e173]:
+            - link "Contact" [ref=f27e174] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=f27e175]:
+            - button "Manage cookies" [ref=f27e177] [cursor=pointer]
+          - listitem [ref=f27e178]:
+            - button "Do not share my personal information" [ref=f27e180] [cursor=pointer]

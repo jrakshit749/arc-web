@@ -1,0 +1,70 @@
+- generic [ref=f29e1]:
+  - generic [ref=f29e2]:
+    - link "Skip to content" [ref=f29e3] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=f29e4]:
+      - navigation "Primary" [ref=f29e5]:
+        - generic [ref=f29e6]:
+          - link "ARC home" [ref=f29e7] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f29e10]: ARC
+          - link "View changelog, version 2.1.1" [ref=f29e11] [cursor=pointer]:
+            - /url: /changelog
+            - text: v2.1.1
+        - button "Open menu" [ref=f29e13] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f29e14]: ☰
+    - main [ref=f29e16]:
+      - heading "FAQs" [level=1] [ref=f29e17]
+      - generic [ref=f29e18]:
+        - heading [level=2] [ref=f29e20]:
+          - button "What is ARC?" [ref=f29e21] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f29e22]: +
+        - heading [level=2] [ref=f29e25]:
+          - button "What Mac and macOS version do I need?" [ref=f29e26] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f29e27]: +
+        - heading [level=2] [ref=f29e30]:
+          - button "Which activities does ARC support?" [ref=f29e31] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f29e32]: +
+        - heading [level=2] [ref=f29e35]:
+          - button "What permissions does ARC need?" [ref=f29e36] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f29e37]: +
+        - heading [level=2] [ref=f29e40]:
+          - button "Does ARC support YouTube controls?" [ref=f29e41] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f29e42]: +
+        - heading [level=2] [ref=f29e45]:
+          - button "How do I update ARC?" [ref=f29e46] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f29e47]: +
+        - generic [ref=f29e49]:
+          - heading [level=2] [ref=f29e50]:
+            - button "What license is ARC released under?" [expanded] [active] [ref=f29e51] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f29e52]: −
+          - region "What license is ARC released under?" [ref=f29e74]:
+            - paragraph [ref=f29e75]: The project README says license information will be added as the project approaches public release. Check the repository for the current terms.
+        - heading [level=2] [ref=f29e55]:
+          - button "Where can I report a bug?" [ref=f29e56] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f29e57]: +
+      - generic [ref=f29e59]:
+        - heading "Have more questions?" [level=2] [ref=f29e60]
+        - paragraph [ref=f29e61]:
+          - link "Open an issue on GitHub" [ref=f29e62] [cursor=pointer]:
+            - /url: https://github.com/rishitrebant/arc/issues
+          - text: for product questions or bug reports.
+    - contentinfo [ref=f29e63]:
+      - generic [ref=f29e64]:
+        - link "FAQs" [ref=f29e65] [cursor=pointer]:
+          - /url: /faqs
+        - link "Changelog" [ref=f29e66] [cursor=pointer]:
+          - /url: /changelog
+        - link "Download" [ref=f29e67] [cursor=pointer]:
+          - /url: /download
+        - link "Privacy" [ref=f29e68] [cursor=pointer]:
+          - /url: /privacy
+        - link "Releases" [ref=f29e69] [cursor=pointer]:
+          - /url: https://github.com/rishitrebant/arc/releases/latest
+        - link "Report an issue" [ref=f29e70] [cursor=pointer]:
+          - /url: https://github.com/rishitrebant/arc/issues
+        - link "GitHub" [ref=f29e71] [cursor=pointer]:
+          - /url: https://github.com/rishitrebant/arc
+      - generic [aria-hidden]: ARC
+      - paragraph [ref=f29e72]: The notch, extended.
+  - alert [ref=f29e73]

@@ -1,0 +1,118 @@
+- generic [ref=f28e1]:
+  - generic [ref=f28e2]:
+    - link "Skip to content" [ref=f28e3] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=f28e4]:
+      - navigation "Primary" [ref=f28e5]:
+        - generic [ref=f28e6]:
+          - link "ARC home" [ref=f28e7] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f28e10]: ARC
+          - link "View changelog, version 2.1.1" [ref=f28e11] [cursor=pointer]:
+            - /url: /changelog
+            - text: v2.1.1
+        - button "Open menu" [ref=f28e164] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f28e165]: ☰
+    - main [ref=f28e16]:
+      - generic [ref=f28e17]:
+        - heading "The notch, extended." [level=1] [ref=f28e18]: The notch,extended.
+        - paragraph [ref=f28e19]: A native-feeling Live Activity system for macOS, with a home for what’s happening right now.
+        - generic [ref=f28e20]:
+          - link "Download ARC v2.1.1" [ref=f28e21] [cursor=pointer]:
+            - /url: https://github.com/rishitrebant/arc/releases/latest
+          - link "Explore the project" [ref=f28e24] [cursor=pointer]:
+            - /url: https://github.com/rishitrebant/arc
+      - region "MacBook model and ARC demo" [ref=f28e25]:
+        - group "Interactive MacBook model" [ref=f28e26]:
+          - generic [ref=f28e156]:
+            - img "Interactive 3D MacBook Pro M3 16-inch model. Use mouse, touch or arrow keys to move." [ref=f28e158]
+            - region "Live announcements":
+              - status
+        - paragraph [ref=f28e34]:
+          - text: “macbook pro M3 16 inch 2024” by
+          - link "jackbaeten" [ref=f28e35] [cursor=pointer]:
+            - /url: https://sketchfab.com/jackbaeten
+          - text: "on"
+          - link "Sketchfab" [ref=f28e36] [cursor=pointer]:
+            - /url: https://sketchfab.com/3d-models/macbook-pro-m3-16-inch-2024-8e34fc2b303144f78490007d91ff57c4
+          - text: ·
+          - link "CC BY 4.0" [ref=f28e37] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by/4.0/
+        - generic [ref=f28e38]:
+          - heading "Explore the experience" [level=2] [ref=f28e39]
+          - paragraph [ref=f28e40]: Sample interactions only; this preview does not control the macOS app.
+        - group "Interactive ARC demo" [ref=f28e41]:
+          - generic [ref=f28e42]:
+            - generic [ref=f28e43]:
+              - generic [ref=f28e44]: A
+              - text: ARC
+            - generic [ref=f28e49]: 9:41
+          - generic [ref=f28e50]:
+            - complementary [ref=f28e51]:
+              - strong [ref=f28e52]: Activities
+              - button "Music" [ref=f28e53] [cursor=pointer]
+              - button "Timer" [ref=f28e58] [cursor=pointer]
+              - button "Bluetooth" [ref=f28e63] [cursor=pointer]
+              - button "Downloads" [active] [pressed] [ref=f28e67] [cursor=pointer]
+              - generic [ref=f28e72]: Local demo
+            - generic [ref=f28e73]:
+              - generic [ref=f28e74]:
+                - generic [ref=f28e75]:
+                  - text: NOW ON YOUR MAC
+                  - heading "Downloads" [level=2] [ref=f28e167]
+                - generic [ref=f28e77]: LIVE
+              - button "Download progress · Sample Tap to expand activity" [ref=f28e168] [cursor=pointer]:
+                - generic [ref=f28e84]:
+                  - strong [ref=f28e85]: Download progress · Sample
+                  - generic [ref=f28e86]: Tap to expand activity
+                - generic [aria-hidden] [ref=f28e87]: +
+              - paragraph [ref=f28e88]: Illustrative local demo, not the macOS app.
+      - region "ARC features" [ref=f28e89]:
+        - generic [ref=f28e90]:
+          - article [ref=f28e91]:
+            - heading "Music & YouTube" [level=2] [ref=f28e95]
+            - paragraph [ref=f28e96]: Now-playing details and playback controls for music and supported browser video.
+          - article [ref=f28e97]:
+            - heading "Timers & Pomodoro" [level=2] [ref=f28e101]
+            - paragraph [ref=f28e102]: Run timers, a stopwatch, and Pomodoro sessions from the island.
+          - article [ref=f28e103]:
+            - heading "Bluetooth audio" [level=2] [ref=f28e106]
+            - paragraph [ref=f28e107]: See connected audio devices and battery levels when macOS reports them.
+          - article [ref=f28e108]:
+            - heading "Calendar" [level=2] [ref=f28e111]
+            - paragraph [ref=f28e112]: Keep an eye on the next meeting, with supported meeting-app join actions.
+          - article [ref=f28e113]:
+            - heading "Downloads" [level=2] [ref=f28e117]
+            - paragraph [ref=f28e118]: Track browser downloads and jump to a download or show it in Finder.
+          - article [ref=f28e119]:
+            - heading "File shelf & AirDrop" [level=2] [ref=f28e125]
+            - paragraph [ref=f28e126]: Park a file at the notch or send it with AirDrop.
+          - article [ref=f28e127]:
+            - heading "System status" [level=2] [ref=f28e132]
+            - paragraph [ref=f28e133]: Surface charging, battery, Focus, Caps Lock, and privacy indicators.
+          - article [ref=f28e134]:
+            - heading "Launcher & shortcuts" [level=2] [ref=f28e138]
+            - paragraph [ref=f28e139]: Open the launcher and start common actions with keyboard shortcuts.
+      - generic [ref=f28e140]:
+        - link "Get ARC v2.1.1" [ref=f28e141] [cursor=pointer]:
+          - /url: https://github.com/rishitrebant/arc/releases/latest
+        - paragraph [ref=f28e144]: macOS 14 or later · MacBook with a notch
+    - contentinfo [ref=f28e145]:
+      - generic [ref=f28e146]:
+        - link "FAQs" [ref=f28e147] [cursor=pointer]:
+          - /url: /faqs
+        - link "Changelog" [ref=f28e148] [cursor=pointer]:
+          - /url: /changelog
+        - link "Download" [ref=f28e149] [cursor=pointer]:
+          - /url: /download
+        - link "Privacy" [ref=f28e150] [cursor=pointer]:
+          - /url: /privacy
+        - link "Releases" [ref=f28e151] [cursor=pointer]:
+          - /url: https://github.com/rishitrebant/arc/releases/latest
+        - link "Report an issue" [ref=f28e152] [cursor=pointer]:
+          - /url: https://github.com/rishitrebant/arc/issues
+        - link "GitHub" [ref=f28e153] [cursor=pointer]:
+          - /url: https://github.com/rishitrebant/arc
+      - generic [aria-hidden]: ARC
+      - paragraph [ref=f28e154]: The notch, extended.
+  - alert [ref=f28e155]

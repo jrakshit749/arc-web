@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ARC Website
 
-## Getting Started
+A responsive Next.js website for ARC, the native-feeling Live Activity system for macOS.
 
-First, run the development server:
+## Run locally
 
-```bash
+```powershell
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Other available scripts:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```powershell
+npm run lint
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Pages
 
-## Learn More
+- `/` — ARC overview, local MacBook model, and a sample interactive demo
+- `/download` — link to the latest official GitHub release
+- `/faqs` — product facts based on ARC’s public repository
+- `/changelog` — selected release notes with a link to the full changelog
+- `/recover` — legacy route that explains ARC’s license-information status
+- `/privacy` — permissions documented by ARC’s README; not a legal privacy policy
 
-To learn more about Next.js, take a look at the following resources:
+## Product information
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The [ARC application repository](https://github.com/rishitrebant/arc) is the source of truth for features, compatibility, releases, permissions, and licensing. Do not describe ARC as free or open source: the repository currently says license information will be added as the project approaches public release.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The on-page activity controls are a local illustrative demo and do not control the macOS app.
 
-## Deploy on Vercel
+## MacBook model
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+On eligible desktop devices, the homepage lazy-loads `public/models/macbook-pro-m3-16-inch-2024.glb` locally with `@google/model-viewer`; it does not embed the Sketchfab website. Narrow screens, reduced-motion settings, and data-saver mode use a static fallback. The model is by [jackbaeten](https://sketchfab.com/jackbaeten), from [Sketchfab](https://sketchfab.com/3d-models/macbook-pro-m3-16-inch-2024-8e34fc2b303144f78490007d91ff57c4), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution is shown next to the model.

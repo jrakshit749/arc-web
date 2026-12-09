@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://localhost:3000/",
+ "root": null,
+ "kind": "software",
+ "category": "Live Activity system",
+ "primary": "Download ARC",
+ "rounds": 3,
+ "start": "2026-12-08T19:31:05.354Z",
+ "by": "gate.mjs --start"
+}

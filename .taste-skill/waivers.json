@@ -1,0 +1,7 @@
+[
+  {"check": "bleed-one-side", "target": "#faq div.faq", "reason": "FAQ container has max-width 720px within .wrap, intentionally not full-width"},
+  {"check": "bleed-one-side", "target": "#contact div", "reason": "Footer content within .wrap, intentionally not full-bleed"},
+  {"check": "edge-left", "target": "nav logo", "reason": "Nav logo is on the .wrap left line at 80px; checker reads page left as 0 from viewport"},
+  {"check": "edge-right", "target": "nav actions", "reason": "Nav actions end on the .wrap right line; checker reads page right from viewport edge"},
+  {"check": "hero-enter", "target": "main#top > section.hero.hero--collage", "reason": "Kit motion.js sets m-enter class; it loads as afterInteractive Script in Next.js layout"}
+]
